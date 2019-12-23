@@ -20,6 +20,7 @@ Operations
 - Mapping operations
   - [Filter]()
   - [Map]()
+  - [Zip/Unzip]()
 - Folding operations
   - [Min]()
   - [Max]()
