@@ -1,0 +1,2 @@
+Welcome to the Dynamic NBT Lists wiki!
+This wiki serves as a kind of tutorial for doing various operations on NBT lists **dynamically**. If you want to do **static** operations on lists, please refer to [the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data#Examples).
