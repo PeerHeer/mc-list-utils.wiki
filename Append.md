@@ -1,6 +1,13 @@
-## Append
-Appending to a list can be done in one command using native constructs. In the following example, we'll be appending Path.To.Element to the list Path.To.List in storage:
+## Usage
+Appending to a list can be done using the `data modify` command, which is built-in and **not** used by Dynamic NBT Lists. For dynamic uses, you can use `data modify <storage|block|entity> <idendifier> <path> append from <storage|block|entity> <identifier> <path>`.
 
-`data modify storage namespace:identifier Path.To.List append from <storage|block|entity> <identifier> Path.To.Element`
+## Example
+In the following example, we'll be appending the `CustomName` of the executing entity `@s` to a list of strings `List.String` in the examples:list storage:
 
-Note that appending an element to a list will fail if the element is not of the same type as all other elements in the list.
+`data modify storage examples:list List.String append from entity @s CustomName`
+
+## Notes
+Appending an element to a list will fail if the element is not of the same type as all other elements in the list.
+
+## External links
+* [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
