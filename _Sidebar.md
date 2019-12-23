@@ -12,8 +12,9 @@ Operations
   - [Sort]()
   - [Slice]()
 - Non-modifying operations
-  - [Contains](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Contains)
-  - [Count](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Count)
+  - [Length]()
+  - [Contains]()
+  - [Count]()
   - [Matches]()
 - Mapping operations
   - [Filter]()
