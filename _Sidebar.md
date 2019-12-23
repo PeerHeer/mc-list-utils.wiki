@@ -24,6 +24,8 @@ Operations
   - [Min]()
   - [Max]()
   - [Sum]()
+  - [All]()
+  - [Any]()
 
 Iteration
 * TBD
