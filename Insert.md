@@ -7,12 +7,25 @@ In the following example, we'll inserting the `CustomName` of the executing enti
 
 `data modify storage examples:list List.String insert 2 from entity @s CustomName`
 
+## Errors
+Errors that display when executing the command from chat.
+
+| Error | Message |
+| ----- | ------- |
+| Invalid type | `Nothing changed, the specified properties already have these values` |
+| Not a list | `Expected list, got: <value>` |
+| Index out of bounds | `Invalid list index: <index>`|
+
+## Return values
+Values that are returned using `execute store result`.
+
+| Value | Meaning |
+| ----- | ----- |
+| 0 | Failure |
+| 1 | Success |
+
 # Using a dynamic index
 TBD
-
-# Notes
-* Inserting an element into a list will fail if the element is not of the same type as all other elements in the list.
-* Inserting an element into a list will fail if the index provided is out of bounds.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
