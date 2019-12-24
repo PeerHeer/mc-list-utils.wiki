@@ -19,10 +19,10 @@ Errors that display when executing the `dynalist:contains` function as a player 
 | TBD | TBD |
 
 # Return values
-### Success
+## Success
 The success of the operation is stored in the `$dynalist.success dynalist.out` score. This score is `1` on success and `0` otherwise.
 
-### Result
+## Result
 The result of the operation is stored in the `$dynalist.result dynalist.out` score. The result is equal to the amount of times the element occurred in the list.
 
 # Example
