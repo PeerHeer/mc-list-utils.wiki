@@ -1,13 +1,6 @@
 # Usage
 Finding the length of a list can be done with the `data get` command combined with `execute store result`, which is built-in and **not** used by Dynamic Lists. For dynamic uses, you can use `data get storage|block|entity <identifier> <path>`.
 
-# Example
-In the following example, we'll find the length of the `List.String` list in the `examples:list` storage and store it in the `length` score with the fake player `$length`:
-
-```mcfunction
-execute store result score $length length run data get storage examples:list List.String
-```
-
 # Errors
 Errors that display when executing the command from chat.
 
@@ -18,6 +11,14 @@ Errors that display when executing the command from chat.
 
 # Return values
 The value returned using `execute store result` represents either the value of the element for numeric values or the length of the element for all other values.
+
+# Example
+Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to find its length and store it in the `$length lenghtObj` score:
+
+```mcfunction
+execute store result score $length lengthObj run data get storage dynalist:examples ExampleList
+```
+This will result in a `$length lenghtObj` score of `4`.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
