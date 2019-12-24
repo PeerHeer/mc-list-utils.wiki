@@ -21,8 +21,8 @@ Values that are returned using `execute store result`.
 
 | Value | Meaning |
 | ----- | ----- |
-| 0 | Failure |
-| 1 | Success |
+| `0` | Failure |
+| `>=1` | Success |
 
 # Using a dynamic index
 TBD
