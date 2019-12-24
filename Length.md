@@ -17,12 +17,7 @@ Errors that display when executing the command from chat.
 | Objective does not exist | `Unknown scoreboard objective '<objective'` |
 
 # Return values
-Values that are returned using `execute store result|success`.
-
-| Value | Meaning |
-| ----- | ----- |
-| `0` | Length 0 / Failure |
-| `>=1` | Length of the list/compound / Success |
+The value returned using `execute store result` represents either the value of the element for numeric values or the length of the element for all other values.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
