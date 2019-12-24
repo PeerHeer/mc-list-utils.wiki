@@ -7,11 +7,20 @@ In the following example, we'll be prepending the `CustomName` of the executing 
 `data modify storage examples:list List.String prepend from entity @s CustomName`
 
 # Errors
-* Fails if the element to append is not of the same type as all elements in the list.
-* Fails if the NBT tag to prepend to is not a list.
+Errors that display when executing the command from chat.
+
+| Error | Message |
+| ----- | ------- |
+| Invalid type | `Nothing changed, the specified properties already have these values` |
+| Not a list | `Expected list, got: <value>` |
 
 # Return values
-TBD
+Values that are returned using `execute store result`.
 
-## External links
+| Value | Meaning |
+| ----- | ----- |
+| 0 | Failure |
+| 1 | Success |
+
+# External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
