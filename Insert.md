@@ -2,13 +2,6 @@
 ## Usage
 Inserting into a list can be done using the `data modify` command, which is built-in and **not** used by Dynamic Lists. For dynamic uses, you can use `data modify storage|block|entity <identifier> <path> insert <index> from storage|block|entity <identifier> <path>`. **Note that the index is _not_ dynamic in this case!**
 
-## Example
-In the following example, we'll be inserting the `CustomName` of the executing entity `@s` into a list of strings `List.String` in the `examples:list` storage at index `2`:
-
-```mcfunction
-data modify storage examples:list List.String insert 2 from entity @s CustomName
-```
-
 ## Errors
 Errors that display when executing the command from chat.
 
@@ -25,6 +18,14 @@ Values that are returned using `execute store result`.
 | ----- | ----- |
 | `0` | Failure |
 | `>=1` | Amount of lists modified |
+
+## Example
+Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to insert the string "hihixd" into it at index 2:
+
+```mcfunction
+data modify storage dynalist:examples ExampleList insert 2 value "hihixd"
+```
+This will result in the list `ExampleList: ["abc", "Hello World!", "hihixd", "abc", "def"]`.
 
 # Using a dynamic index
 TBD
