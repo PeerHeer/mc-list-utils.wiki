@@ -1,7 +1,7 @@
-## Usage
+# Usage
 Appending to a list can be done using the `data modify` command, which is built-in and **not** used by Dynamic NBT Lists. For dynamic uses, you can use `data modify <storage|block|entity> <idendifier> <path> append from <storage|block|entity> <identifier> <path>`.
 
-## Example
+# Example
 In the following example, we'll be appending the `CustomName` of the executing entity `@s` to a list of strings `List.String` in the examples:list storage:
 
 `data modify storage examples:list List.String append from entity @s CustomName`
