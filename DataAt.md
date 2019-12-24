@@ -32,7 +32,7 @@ Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in th
 ```mcfunction
 # Add List to the input.
 data modify storage dynalist:in List set from storage dynalist:examples ExampleList
-# Add Data to the input.
+# Add the index to the input.
 scoreboard players set $dynalist.index dynalist.in 1
 # Call the function.
 function dynalist:data_at
