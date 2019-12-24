@@ -4,7 +4,9 @@ Appending to a list can be done using the `data modify` command, which is built-
 # Example
 In the following example, we'll be appending the `CustomName` of the executing entity `@s` to a list of strings `List.String` in the `examples:list` storage:
 
-`data modify storage examples:list List.String append from entity @s CustomName`
+```mcfunction
+data modify storage examples:list List.String append from entity @s CustomName
+```
 
 # Errors
 Errors that display when executing the command from chat.
