@@ -4,7 +4,9 @@ Extending a list with another list can be done using the `data modify` command, 
 # Example
 In the following example, we'll extend the list of strings `List.String` in the `examples:list` storage with the `Tags` list of the executing entity `@s`:
 
-`data modify storage examples:list List.String append from entity @s Tags[]`
+```mcfunction
+data modify storage examples:list List.String append from entity @s Tags[]
+```
 
 # Errors
 Errors that display when executing the command from chat.
