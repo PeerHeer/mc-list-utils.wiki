@@ -14,7 +14,7 @@ Errors that display when executing the command from chat.
 | Error | Message |
 | ----- | ------- |
 | Element does not exist | `Found no elements matching <element>` |
-| Objective does not exist | `Unknown scoreboard objective '<objective'` |
+| Objective does not exist | `Unknown scoreboard objective '<objective>'` |
 
 # Return values
 The value returned using `execute store result` represents either the value of the element for numeric values or the length of the element for all other values.
