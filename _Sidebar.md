@@ -12,11 +12,11 @@ Operations
   - [Sort]()
   - [Slice]()
 - Non-modifying operations
-  - [Length]()
-  - [Contains]()
-  - [Count]()
-  - [IndexOf]()
-  - [DataAt]()
+  - [Length](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Length)
+  - [Contains](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Contains)
+  - [Count](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Count)
+  - [IndexOf](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/IndexOf)
+  - [DataAt](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/DataAt)
 - Mapping operations
   - [Filter]()
   - [Map]()
