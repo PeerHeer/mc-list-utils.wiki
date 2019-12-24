@@ -21,8 +21,8 @@ Values that are returned using `execute store result|success`.
 
 | Value | Meaning |
 | ----- | ----- |
-| `0` | Failure **OR** Length 0 |
-| `>=1` | Length of the list/compound |
+| `0` | Length 0 / Failure |
+| `>=1` | Length of the list/compound / Success |
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
