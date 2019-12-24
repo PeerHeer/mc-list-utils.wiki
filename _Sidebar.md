@@ -16,7 +16,7 @@ Operations
   - [Contains]()
   - [Count]()
   - [IndexOf]()
-  - [Access]()
+  - [DataAt]()
 - Mapping operations
   - [Filter]()
   - [Map]()
