@@ -1,5 +1,8 @@
+# Description
+The `dynalist:contains` function checks if a list contains an element.
+
 # Usage
-The `dynalist:contains` function checks if a list contains an element. Input is given using the `dynalist:in` storage:
+Input is given using the `dynalist:in` storage:
 
 | Field | Meaning |
 | ----- | ----- |
