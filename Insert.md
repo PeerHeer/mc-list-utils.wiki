@@ -5,7 +5,9 @@ Inserting into a list can be done using the `data modify` command, which is buil
 ## Example
 In the following example, we'll be inserting the `CustomName` of the executing entity `@s` into a list of strings `List.String` in the `examples:list` storage at index `2`:
 
-`data modify storage examples:list List.String insert 2 from entity @s CustomName`
+```mcfunction
+data modify storage examples:list List.String insert 2 from entity @s CustomName
+```
 
 ## Errors
 Errors that display when executing the command from chat.
