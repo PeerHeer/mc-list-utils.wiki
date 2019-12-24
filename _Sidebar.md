@@ -33,5 +33,6 @@ Operations
 Iteration
 * TBD
 
-Comparisons
-* TBD
+Comparison
+* [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
+* [Creating custom Comparison Functions]()
