@@ -6,8 +6,12 @@ In the following example, we'll be appending the `CustomName` of the executing e
 
 `data modify storage examples:list List.String append from entity @s CustomName`
 
-## Notes
-* Appending an element to a list will fail if the element is not of the same type as all other elements in the list.
+# Errors
+* Fails if the element to append is not of the same type as all elements in the list.
+* Fails if the NBT tag to append to is not a list.
 
-## External links
+# Return values
+TBD
+
+# External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
