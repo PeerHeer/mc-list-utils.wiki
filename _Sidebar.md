@@ -27,6 +27,8 @@ Operations
   - [Sum]()
   - [All]()
   - [Any]()
+  - [FoldR]()
+  - [FoldL]()
 
 Iteration
 * TBD
