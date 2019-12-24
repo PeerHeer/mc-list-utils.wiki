@@ -1,13 +1,26 @@
-## Usage
+# Usage
 Extending a list with another list can be done using the `data modify` command, which is built-in and **not** used by Dynamic NBT Lists. For dynamic uses, you can use `data modify <storage|block|entity> <idendifier> <path> append from <storage|block|entity> <identifier> <path>[]` (note the square brackets in the second path!). This works because adding empty square brackets after a path to a list will select all individual elements in that list. All of these elements will thus be appended to the new, extended list.
 
-## Example
+# Example
 In the following example, we'll extend the list of strings `List.String` in the `examples:list` storage with the `Tags` list of the executing entity `@s`:
 
 `data modify storage examples:list List.String append from entity @s Tags[]`
 
-## Notes
-* Extending a list will fail if both lists have different types associated with them.
+# Errors
+Errors that display when executing the command from chat.
 
-## External links
+| Error | Message |
+| ----- | ------- |
+| Invalid type | `Nothing changed, the specified properties already have these values` |
+| Not a list | `Expected list, got: <value>` |
+
+# Return values
+Values that are returned using `execute store result`.
+
+| Value | Meaning |
+| ----- | ----- |
+| 0 | Failure |
+| 1 | Success |
+
+# External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
