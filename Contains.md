@@ -11,6 +11,10 @@ Input is given using the `dynalist:in` storage:
 
 After defining the input, run the function `dynalist:contains`.
 
+### Comparison functions
+Various comparison functions can be used to match elements. For more about comparison functions, see the [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions) page.
+
+
 # Errors
 Errors that display when executing the `dynalist:contains` function as a player in debug mode.
 
