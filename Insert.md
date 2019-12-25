@@ -29,7 +29,7 @@ This will result in the list `ExampleList: ["abc", "Hello World!", "hihixd", "ab
 
 # Using a dynamic index
 ## Description
-The `dynalist:insert` function inserts an element at an index.
+The `dynalist:insert` function inserts an element at a **dynamic** index.
 
 ## Usage
 Input is given using the `dynalist:in` storage:
