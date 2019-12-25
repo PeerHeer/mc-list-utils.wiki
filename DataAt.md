@@ -13,7 +13,7 @@ Additionally, the index should be put in the `$dynalist.index dynalist.in` score
 After defining the input, run the function `dynalist:data_at`.
 
 # Errors
-Errors that display when executing the `dynalist:contains` function as a player in debug mode.
+Errors that display when executing the `dynalist:data_at` function as a player in debug mode.
 
 | Error | Message |
 | ----- | ------- |
