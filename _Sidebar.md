@@ -33,6 +33,6 @@ Operations
 Iterations
 * TBD
 
-Comparisons
+Customization
 * [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
 * [Creating custom Comparison Functions]()
