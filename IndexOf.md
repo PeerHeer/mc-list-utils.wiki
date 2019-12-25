@@ -1,5 +1,5 @@
 # Description
-The `dynalist:index_of` function finds the **last** index where the element at that index is equal to the input element.
+The `dynalist:index_of` function finds the **last** index where an element occurs.
 
 # Usage
 Input is given using the `dynalist:in` storage:
@@ -7,7 +7,7 @@ Input is given using the `dynalist:in` storage:
 | Field | Meaning |
 | ----- | ----- |
 | `List` | The list that contains the element. |
-| `Data` | The element that is at the index to find. |
+| `Data` | The element to find the index of. |
 
 After defining the input, run the function `dynalist:index_of`.
 
