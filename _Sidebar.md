@@ -17,7 +17,7 @@ Operations
   - [Count](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Count)
   - [IndexOf](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/IndexOf)
   - [DataAt](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/DataAt)
-- Mapping operations
+- Misc operations
   - [Filter]()
   - [Map]()
   - [Zip/Unzip]()
