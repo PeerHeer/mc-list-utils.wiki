@@ -8,7 +8,7 @@ Operations
   - [Extend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Extend)
   - [Delete]()
   - [Replace]()
-  - [Reverse]()
+  - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
   - [Sort]()
   - [Slice]()
 - Non-modifying operations
