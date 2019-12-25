@@ -70,7 +70,7 @@ scoreboard players set $dynalist.index dynalist.in 2
 # Call the function.
 function dynalist:insert
 ```
-This will result in the list `ExampleList: ["abc", "Hello World!", "hihixd", "abc", "def"]`.
+This will result in the list `["abc", "Hello World!", "hihixd", "abc", "def"]`.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
