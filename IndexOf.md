@@ -12,7 +12,7 @@ Input is given using the `dynalist:in` storage:
 | `List` | The list that contains the element. |
 | `Data` | The element to find the index of. |
 
-After defining the input, run one of the `index_of` functions.
+After defining the input, run one of the `dynalist:index_of` functions.
 
 ### Comparison functions
 Various comparison functions can be used to match elements. For more about comparison functions, see the [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions) page.
