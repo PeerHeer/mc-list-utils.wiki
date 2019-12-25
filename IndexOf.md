@@ -1,7 +1,7 @@
 # Description
 The `IndexOf` operation finds the index of a data element. In Dynamic Lists, there are 3 functions for `IndexOf`:
 * The `dynalist:index_of_last` function finds the **last** index where an element occurs. This function is recommended, as it has the most efficient implementation. Of course, the ideal function depends on your use case.
-* The `dynalist:index_of_last` function finds the **first** index where an element occurs.
+* The `dynalist:index_of_first` function finds the **first** index where an element occurs.
 * The `dynalist:index_of_all` function finds **all** indices where an element occurs.
 
 # Usage
