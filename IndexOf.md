@@ -15,7 +15,7 @@ After defining the input, run the function `dynalist:index_of`.
 Various comparison functions can be used to do this operation. For more about comparison functions, see the [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions) page.
 
 # Errors
-Errors that display when executing the `dynalist:contains` function as a player in debug mode.
+Errors that display when executing the `dynalist:index_of` function as a player in debug mode.
 
 | Error | Message |
 | ----- | ------- |
