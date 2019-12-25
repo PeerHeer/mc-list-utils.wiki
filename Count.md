@@ -12,7 +12,7 @@ Input is given using the `dynalist:in` storage:
 After defining the input, run the function `dynalist:count`.
 
 # Errors
-Errors that display when executing the `dynalist:contains` function as a player in debug mode.
+Errors that display when executing the `dynalist:count` function as a player in debug mode.
 
 | Error | Message |
 | ----- | ------- |
