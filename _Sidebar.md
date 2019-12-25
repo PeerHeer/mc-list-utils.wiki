@@ -1,5 +1,10 @@
 [Main page](https://github.com/PeerHeer/dynamic-nbt-lists/wiki)
 
+Usage
+* [Input]()
+* [Output]()
+* [Debug mode]()
+
 Operations
 - Modifying operations
   - [Append](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Append)
