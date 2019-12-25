@@ -33,7 +33,7 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 The result of the operation is stored in the `$dynalist.result dynalist.out` score. The result is equal to the amount of times the element occurred in the list.
 
 #### Using `index_of_all`
-The result of this operation is stored in the `List` field in the `dynalist:out` storage. This list contains all indices that the element occurred at, ordered from large to small.
+The result of this operation is stored in the `List` field in the `dynalist:out` storage. This list contains all indices that the element occurred at, ordered from large to small. Additionally, the `$dynalist.result dynalist.out` score contains the length of this list.
 
 # Example
 Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to find the index of the element that is equal to `"abc"`:
