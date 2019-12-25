@@ -11,7 +11,7 @@ Input is given using the `dynalist:in` storage:
 
 After defining the input, run the function `dynalist:index_of`.
 
-## Comparison functions
+### Comparison functions
 Various comparison functions can be used to do this operation. For more about comparison functions, see the [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions) page.
 
 # Errors
