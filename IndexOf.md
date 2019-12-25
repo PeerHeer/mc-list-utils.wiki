@@ -18,7 +18,7 @@ After defining the input, run one of the `index_of` functions.
 Various comparison functions can be used to match elements. For more about comparison functions, see the [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions) page.
 
 # Errors
-Errors that display when executing the `dynalist:index_of_*` functions as a player in debug mode.
+Errors that display when executing the `dynalist:index_of` functions as a player in debug mode.
 
 | Error | Message |
 | ----- | ------- |
