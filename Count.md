@@ -11,6 +11,10 @@ Input is given using the `dynalist:in` storage:
 
 After defining the input, run the function `dynalist:count`.
 
+### Comparison functions
+Various comparison functions can be used to match elements. For more about comparison functions, see the [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions) page.
+
+
 # Errors
 Errors that display when executing the `dynalist:count` function as a player in debug mode.
 
@@ -19,10 +23,10 @@ Errors that display when executing the `dynalist:count` function as a player in 
 | TBD | TBD |
 
 # Return values
-## Success
+### Success
 The success of the operation is stored in the `$dynalist.success dynalist.out` score. This score is `1` on success and `0` otherwise.
 
-## Result
+### Result
 The result of the operation is stored in the `$dynalist.result dynalist.out` score. The result is equal to the amount of times the element occurred in the list.
 
 # Example
