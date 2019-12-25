@@ -6,7 +6,7 @@ Operations
   - [Prepend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Prepend)
   - [Insert](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Insert)
   - [Extend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Extend)
-  - [Delete]()
+  - [Delete](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Delete)
   - [Replace]()
   - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
   - [Sort]()
