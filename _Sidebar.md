@@ -17,13 +17,12 @@ Operations
   - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
   - [Slice]()
   - [Sort]()
-
 - Non-modifying operations
-  - [Length](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Length)
   - [Contains](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Contains)
   - [Count](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Count)
-  - [IndexOf](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/IndexOf)
   - [DataAt](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/DataAt)
+  - [IndexOf](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/IndexOf)
+  - [Length](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Length)
 - Misc operations
   - [Filter]()
   - [Map]()
