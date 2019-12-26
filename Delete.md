@@ -40,14 +40,14 @@ The result of the operation is stored in the `List` field in the `dynalist:out` 
 Additionally, the `$dynalist.result dynalist.out` score contains the amount of elements deleted when using `delete_all`.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to delete all occurrences of `"abc"`:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to delete all occurrences of `"foo"`:
 
 ```mcfunction
 # Add List to the input.
 data modify storage dynalist:in List set from storage dynalist:examples ExampleList
 # Add Data to the input.
-data modify storage dynalist:in Data set value "abc"
+data modify storage dynalist:in Data set value "foo"
 # Call the function.
 function dynalist:delete_all
 ```
-This would return `2` as the result in `$dynalist.result dynalist.out` (deleted 2 elements) and would yield the list `["Hello World!", "def"]`.
+This would return `2` as the result in `$dynalist.result dynalist.out` (deleted 2 elements) and would yield the list `["Hello World!", "bar"]`.
