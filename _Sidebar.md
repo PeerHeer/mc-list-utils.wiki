@@ -8,15 +8,16 @@ Usage
 Operations
 - Modifying operations
   - [Append](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Append)
-  - [Prepend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Prepend)
-  - [Insert](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Insert)
-  - [Extend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Extend)
   - [Delete](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Delete)
+  - [Extend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Extend)
+  - [Insert](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Insert)
   - [Pop](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Pop)
-  - [Replace]()
+  - [Prepend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Prepend)
+  - [Replace](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Replace)
   - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
-  - [Sort]()
   - [Slice]()
+  - [Sort]()
+
 - Non-modifying operations
   - [Length](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Length)
   - [Contains](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Contains)
