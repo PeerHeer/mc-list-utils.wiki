@@ -27,7 +27,7 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 The result of the operation is stored inside the `List` field in the `dynalist:out` storage and contains the list with the inserted element if the operation was successful. The deleted element can be found inside the `Data` field in the `dynalist:out` storage.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to pop the element at index 0:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to pop the element at index 0:
 
 ```mcfunction
 # Add List to the input.
@@ -37,4 +37,4 @@ scoreboard players set $dynalist.index dynalist.in 0
 # Call the function.
 function dynalist:pop
 ```
-This will result in the list `["Hello World!", "abc", "def"]` and the deleted element will be `"abc"`.
+This will result in the list `["Hello World!", "foo", "bar"]` and the deleted element will be `"foo"`.
