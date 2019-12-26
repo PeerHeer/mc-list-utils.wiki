@@ -18,12 +18,12 @@ Values that are returned using `execute store result`.
 | `>=1` | Amount of lists modified |
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to prepend the string "hihixd" to it:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to prepend the string "baz" to it:
 
 ```mcfunction
-data modify storage dynalist:examples ExampleList prepend value "hihixd"
+data modify storage dynalist:examples ExampleList prepend value "baz"
 ```
-This will result in the list `ExampleList: ["hihixd", "abc", "Hello World!", "abc", "def"]`.
+This will result in the list `ExampleList: ["baz", "foo", "Hello World!", "foo", "bar"]`.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
