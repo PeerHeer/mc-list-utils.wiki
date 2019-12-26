@@ -36,14 +36,14 @@ The result of the operation is stored in the `$dynalist.result dynalist.out` sco
 The result of this operation is stored in the `List` field in the `dynalist:out` storage. This list contains all indices that the element occurred at, ordered from large to small. Additionally, the `$dynalist.result dynalist.out` score contains the length of this list.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to find the index of the element that is equal to `"abc"`:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to find the index of the element that is equal to `"foo"`:
 
 ```mcfunction
 # Add List to the input.
 data modify storage dynalist:in List set from storage dynalist:examples ExampleList
 # Add Data to the input.
-data modify storage dynalist:in Data set value "abc"
+data modify storage dynalist:in Data set value "foo"
 # Call the function.
 function dynalist:index_of_last
 ```
-This would return `2` as the result in `$dynalist.result dynalist.out`, because the last index of `"abc"` is 2.
+This would return `2` as the result in `$dynalist.result dynalist.out`, because the last index of `"foo"` is 2.
