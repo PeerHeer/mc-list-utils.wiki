@@ -28,13 +28,13 @@ Operations
   - [Map]()
   - [Zip/Unzip]()
 - Folding operations
-  - [Min]()
-  - [Max]()
-  - [Sum]()
   - [All]()
   - [Any]()
-  - [FoldR]()
   - [FoldL]()
+  - [FoldR]()
+  - [Max]()
+  - [Min]()
+  - [Sum]()
 
 Customization
 * [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
