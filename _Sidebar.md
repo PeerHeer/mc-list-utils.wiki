@@ -15,7 +15,7 @@
   - [Prepend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Prepend)
   - [Replace](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Replace)
   - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
-  - [Slice]()
+  - [Slice](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Slice)
   - [Sort]()
 - Non-modifying operations
   - [Contains](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Contains)
