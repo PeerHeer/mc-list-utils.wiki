@@ -13,7 +13,7 @@ Errors that display when executing the command from chat.
 The value returned using `execute store result` represents either the value of the element for numeric values, or the length of the element for all other values.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to find its length and store it in the `$length lenghtObj` score:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to find its length and store it in the `$length lenghtObj` score:
 
 ```mcfunction
 execute store result score $length lengthObj run data get storage dynalist:examples ExampleList
