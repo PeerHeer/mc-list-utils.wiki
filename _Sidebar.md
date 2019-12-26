@@ -12,6 +12,7 @@ Operations
   - [Insert](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Insert)
   - [Extend](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Extend)
   - [Delete](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Delete)
+  - [Pop](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Pop)
   - [Replace]()
   - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
   - [Sort]()
