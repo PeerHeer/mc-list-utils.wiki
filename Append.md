@@ -18,12 +18,12 @@ Values that are returned using `execute store result|success`.
 | `>=1` | Amount of lists modified |
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to append the string "hihixd" to it:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to append the string "baz" to it:
 
 ```mcfunction
-data modify storage dynalist:examples ExampleList append value "hihixd"
+data modify storage dynalist:examples ExampleList append value "baz"
 ```
-This will result in the list `ExampleList: ["abc", "Hello World!", "abc", "def", "hihixd"]`.
+This will result in the list `ExampleList: ["foo", "Hello World!", "foo", "bar", "baz"]`.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
