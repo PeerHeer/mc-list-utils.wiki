@@ -27,7 +27,7 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 The result of the operation is stored inside the `Data` field in the `dynalist:out` storage.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to find the element at index 1:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to find the element at index 1:
 
 ```mcfunction
 # Add List to the input.
