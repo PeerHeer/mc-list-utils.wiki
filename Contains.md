@@ -30,7 +30,7 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 The result of the operation is stored in the `$dynalist.result dynalist.out` score. The result is always the same as the success.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to find out if it contains the string `"Hello World!"`:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to find out if it contains the string `"Hello World!"`:
 
 ```mcfunction
 # Add List to the input.
