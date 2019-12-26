@@ -25,7 +25,7 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 The result of the operation is stored in the `List` field in the `dynalist:out` storage and contains the reversed list.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to reverse the list:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to reverse the list:
 
 ```mcfunction
 # Add List to the input.
@@ -33,4 +33,4 @@ data modify storage dynalist:in List set from storage dynalist:examples ExampleL
 # Call the function.
 function dynalist:reverse
 ```
-This returns the list `["def", "abc", 'Hello World!", "abc"]`.
+This returns the list `["bar", "foo", "Hello World!", "foo"]`.
