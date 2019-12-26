@@ -1,11 +1,11 @@
 [Main page](https://github.com/PeerHeer/dynamic-nbt-lists/wiki)
 
-**Usage**
+#### Usage
 * [Input]()
 * [Output]()
 * [Debug mode]()
 
-**Operations**
+#### Operations
 - Modifying operations
   - [Append](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Append)
   - [Delete](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Delete)
@@ -36,6 +36,6 @@
   - [Min]()
   - [Sum]()
 
-**Customization**
+#### Customization
 * [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
 * [Creating custom Comparison Functions]()
