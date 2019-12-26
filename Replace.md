@@ -38,21 +38,21 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 ### Result
 The result of the operation is stored in the `List` field in the `dynalist:out` storage. This result contains the list with matching element(s) replaced.
 
-Additionally, the `$dynalist.result dynalist.out` score contains the amount of elements replacedd when using `replace_all`.
+Additionally, the `$dynalist.result dynalist.out` score contains the amount of elements replaceddwhen using `replace_all`.
 
 When using `replace_index`, the replaced element is stored inside the `Data` field in the `dynalist:out` storage.
 
 # Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to replace all occurrences of `"abc"` with `"hihixd"`:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to replace all occurrences of `"foo"` with `"baz"`:
 
 ```mcfunction
 # Add List to the input.
 data modify storage dynalist:in List set from storage dynalist:examples ExampleList
 # Add Data to the input.
-data modify storage dynalist:in Data set value "abc"
+data modify storage dynalist:in Data set value "foo"
 # Add ReplaceData to the input.
-data modify storage dynalist:in ReplaceData set value "hihixd"
+data modify storage dynalist:in ReplaceData set value "baz"
 # Call the function.
 function dynalist:replace_all
 ```
-This would return `2` as the result in `$dynalist.result dynalist.out` (replacedd 2 elements) and would yield the list `["hihixd", "Hello World!", "hihixd", "def"]`.
+This would return `2` as the result in `$dynalist.result dynalist.out` (replaced 2 elements) and would yield the list `["baz", "Hello World!", "baz", "bar"]`.
