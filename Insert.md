@@ -20,12 +20,12 @@ Values that are returned using `execute store result`.
 | `>=1` | Amount of lists modified |
 
 ## Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to insert the string "hihixd" into it at index 2:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to insert the string "baz" into it at index 2:
 
 ```mcfunction
-data modify storage dynalist:examples ExampleList insert 2 value "hihixd"
+data modify storage dynalist:examples ExampleList insert 2 value "baz"
 ```
-This will result in the list `ExampleList: ["abc", "Hello World!", "hihixd", "abc", "def"]`.
+This will result in the list `ExampleList: ["foo", "Hello World!", "baz", "foo", "bar"]`.
 
 # Using a dynamic index
 ## Description
@@ -58,19 +58,19 @@ The success of the operation is stored in the `$dynalist.success dynalist.out` s
 The result of the operation is stored inside the `List` field in the `dynalist:out` storage and contains the list with the inserted element if the operation was successful.
 
 ## Example
-Take the example list `ExampleList: ["abc", "Hello World!", "abc", "def"]` in the `dynalist:examples` storage. We want to insert the string "hihixd" into it at index 2:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to insert the string "baz" into it at index 2:
 
 ```mcfunction
 # Add List to the input.
 data modify storage dynalist:in List set from storage dynalist:examples ExampleList
 # Add Data to the input.
-data modify storage dynalist:in Data set value "hihixd"
+data modify storage dynalist:in Data set value "baz"
 # Add the index to the input.
 scoreboard players set $dynalist.index dynalist.in 2
 # Call the function.
 function dynalist:insert
 ```
-This will result in the list `["abc", "Hello World!", "hihixd", "abc", "def"]`.
+This will result in the list `["foo", "Hello World!", "baz", "foo", "bar"]`.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
