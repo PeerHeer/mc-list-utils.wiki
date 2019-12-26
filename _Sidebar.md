@@ -30,8 +30,8 @@ Operations
 - Folding operations
   - [All]()
   - [Any]()
-  - [FoldL]()
-  - [FoldR]()
+  - [FoldLeft]()
+  - [FoldRight]()
   - [Max]()
   - [Min]()
   - [Sum]()
