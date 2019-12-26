@@ -18,12 +18,12 @@ Values that are returned using `execute store result`.
 | `>=1` | Amount of lists modified |
 
 # Example
-Take the example lists `ExampleList: ["abc", "Hello World!", "abc", "def"]` and `ExtendList: ["efg", "hij", "klm"]` in the `dynalist:examples` storage. We want to extend `ExampleList` with `ExtendList`:
+Take the example lists `ExampleList: ["foo", "Hello World!", "foo", "bar"]` and `ExtendList: ["baz", "foo", "bar"]` in the `dynalist:examples` storage. We want to extend `ExampleList` with `ExtendList`:
 
 ```mcfunction
 data modify storage dynalist:examples ExampleList append from storage dynalist:examples ExtendList[]
 ```
-This will result in the list `ExampleList: ["abc", "Hello World!", "abc", "def", "efg", "hij", "klm"]`.
+This will result in the list `ExampleList: ["foo", "Hello World!", "foo", "bar", "baz", "foo", "bar"]`.
 
 # External links
 * [`data` command on the Minecraft wiki](https://minecraft.gamepedia.com/Commands/data)
