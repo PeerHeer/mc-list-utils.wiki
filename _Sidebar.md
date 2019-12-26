@@ -1,4 +1,4 @@
-[Main page](https://github.com/PeerHeer/dynamic-nbt-lists/wiki)
+### [Main page](https://github.com/PeerHeer/dynamic-nbt-lists/wiki)
 
 ### Usage
 * [Input]()
