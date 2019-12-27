@@ -5,6 +5,10 @@
 * [Output]()
 * [Debug mode]()
 
+### Customization
+* [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
+* [Creating custom Comparison Functions]()
+
 ### Operations
 - Modifying operations
   - [Append](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Append)
@@ -36,7 +40,3 @@
   - [Max]()
   - [Min]()
   - [Sum]()
-
-### Customization
-* [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
-* [Creating custom Comparison Functions]()
