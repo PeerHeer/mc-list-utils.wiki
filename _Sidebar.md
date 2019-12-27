@@ -11,6 +11,7 @@
 * [Comparison functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20functions)
 * [Filter functions]()
 * [Map functions]()
+* [Fold functions]()
 * [Creating custom functions]()
 
 ### Operations
