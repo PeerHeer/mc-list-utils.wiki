@@ -26,7 +26,8 @@
 - Misc operations
   - [Filter]()
   - [Map]()
-  - [Zip/Unzip]()
+  - [Zip]()
+  - [Unzip]()
 - Folding operations
   - [All]()
   - [Any]()
