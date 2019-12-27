@@ -1,6 +1,7 @@
 ### [Main page](https://github.com/PeerHeer/dynamic-nbt-lists/wiki)
 
 ### Usage
+* [Installation]()
 * [Input]()
 * [Output]()
 * [Debug mode]()
