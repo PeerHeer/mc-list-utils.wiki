@@ -6,8 +6,11 @@
 * [Debug mode]()
 
 ### Customization
-* [Comparison Functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20Functions)
-* [Creating custom Comparison Functions]()
+* [Nested loops]()
+* [Comparison functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20functions)
+* [Filter functions]()
+* [Map functions]()
+* [Creating custom functions]()
 
 ### Operations
 - Modifying operations
