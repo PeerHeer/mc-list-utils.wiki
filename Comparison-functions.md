@@ -1,7 +1,7 @@
 # Description
 Comparison functions can be used to compare data in storage. This is used for various operations, including [replace](https://github.com/PeerHeer/mc-list-utils/wiki/Replace), [delete](https://github.com/PeerHeer/mc-list-utils/wiki/Delete) and others.
 
-When doing one of these operations, a comparison function can be specified using the `$listutils.function listutils.in` score. This score corresponds with the ID of the function.
+When doing one of these operations, a comparison function can be specified using the `$listutils.function listutils.in` score. This score corresponds to the ID of the function.
 
 # Default functions
 By default, there are a few comparison functions already included in List Utils. These are located in the `listutils.custom/functions/compare/functions/built_in` directory:
@@ -23,6 +23,7 @@ Users can create custom comparison functions for their own needs. These function
 Comparison functions compare `Root.DataL` and `Root.DataR` elements in the `listutils.private:compare` storage. `Root.DataR` always contains either the input data from the `listutils:in` storage or the current result value. `Root.DataL` always contains the element at the current index in the iteration.
 
 # Return values
+The return value should be stored in the `$listutils.compare.result listutils.out` score.
 The return value of the comparison functions should depend on which data element is smaller:
 
 | Return value | Condition |

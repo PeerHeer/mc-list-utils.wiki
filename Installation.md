@@ -1,1 +1,1 @@
-placeholder
+Go to the [releases](https://github.com/PeerHeer/mc-list-utils/releases) and download the latest release by clicking on `Source code.zip`. Put this zipped file in your `datapacks` folder in your world. The datapack is now installed!

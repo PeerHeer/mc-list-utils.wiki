@@ -2,8 +2,8 @@
 
 ### Usage
 * [Installation](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Installation)
-* [Input](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Input)
-* [Output](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Output)
+<!-- * [Input](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Input)
+* [Output](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Output) -->
 * [Debug mode](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Debug%20mode)
 
 ### Customization
