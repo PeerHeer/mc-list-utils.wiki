@@ -7,7 +7,7 @@
 * [Debug mode](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Debug%20mode)
 
 ### Customization
-* [Nested loops]()
+* [Nested loops](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Nested%20Loops)
 * [Comparison functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20functions)
 * [Filter functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Filter%20functions)
 * [Map functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Map%20functions)
@@ -25,7 +25,7 @@
   - [Replace](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Replace)
   - [Reverse](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Reverse)
   - [Slice](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Slice)
-  - [Sort]()
+  - [Sort](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Sort)
 - Non-modifying operations
   - [Contains](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Contains)
   - [Count](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Count)
@@ -42,6 +42,6 @@
   - [Any](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Any)
   - [FoldLeft](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/FoldLeft)
   - [FoldRight](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/FoldRight)
-  - [Max]()
-  - [Min]()
+  - [Max](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Max)
+  - [Min](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Min)
   - [Sum](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Sum)
