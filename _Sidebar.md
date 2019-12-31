@@ -1,18 +1,18 @@
 ### [Main page](https://github.com/PeerHeer/dynamic-nbt-lists/wiki)
 
 ### Usage
-* [Installation]()
-* [Input]()
-* [Output]()
-* [Debug mode]()
+* [Installation](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Installation)
+* [Input](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Input)
+* [Output](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Input)
+* [Debug mode](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Debug%20mode)
 
 ### Customization
 * [Nested loops]()
 * [Comparison functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Comparison%20functions)
-* [Filter functions]()
-* [Map functions]()
-* [Fold functions]()
-* [Creating custom functions]()
+* [Filter functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Filter%20functions)
+* [Map functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Map%20functions)
+* [Fold functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Fold%20functions)
+* [Creating custom functions](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Custom%20functions)
 
 ### Operations
 - Modifying operations
