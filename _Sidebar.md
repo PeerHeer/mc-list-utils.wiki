@@ -2,9 +2,9 @@
 
 ### Usage
 * [Installation](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Installation)
+* [Debug mode](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Debug%20mode)
 <!-- * [Input](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Input)
 * [Output](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Output) -->
-* [Debug mode](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Debug%20mode)
 
 ### Customization
 * [Nested loops](https://github.com/PeerHeer/dynamic-nbt-lists/wiki/Nested%20Loops)
