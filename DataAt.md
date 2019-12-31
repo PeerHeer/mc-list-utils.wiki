@@ -1,19 +1,19 @@
 # Description
-The `dynalist:data_at` function finds the element at an index.
+The `listutils:data_at` function finds the element at an index.
 
 # Usage
-Input is given using the `dynalist:in` storage:
+Input is given using the `listutils:in` storage:
 
 | Field | Meaning |
 | ----- | ----- |
 | `List` | The list that contains the index. |
 
-Additionally, the index should be put in the `$dynalist.index dynalist.in` score. Negative indices will have the same behavior as using them in a static context.
+Additionally, the index should be put in the `$listutils.index listutils.in` score. Negative indices will have the same behavior as using them in a static context.
 
-After defining the input, run the function `dynalist:data_at`.
+After defining the input, run the function `listutils:data_at`.
 
 # Errors
-Errors that display when executing the `dynalist:data_at` function as a player in debug mode.
+Errors that display when executing the `listutils:data_at` function as a player in debug mode.
 
 | Error | Message |
 | ----- | ------- |
@@ -21,20 +21,20 @@ Errors that display when executing the `dynalist:data_at` function as a player i
 
 # Return values
 ### Success
-The success of the operation is stored in the `$dynalist.success dynalist.out` score. This score is `1` on success and `0` otherwise.
+The success of the operation is stored in the `$listutils.success listutils.out` score. This score is `1` on success and `0` otherwise.
 
 ### Result
-The result of the operation is stored inside the `Data` field in the `dynalist:out` storage.
+The result of the operation is stored inside the `Data` field in the `listutils:out` storage.
 
 # Example
-Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to find the element at index 1:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `listutils:examples` storage. We want to find the element at index 1:
 
 ```mcfunction
 # Add List to the input.
-data modify storage dynalist:in List set from storage dynalist:examples ExampleList
+data modify storage listutils:in List set from storage listutils:examples ExampleList
 # Add the index to the input.
-scoreboard players set $dynalist.index dynalist.in 1
+scoreboard players set $listutils.index listutils.in 1
 # Call the function.
-function dynalist:data_at
+function listutils:data_at
 ```
-This would return `"Hello World!"` inside the `Data` field in the `dynalist:out` storage.
+This would return `"Hello World!"` inside the `Data` field in the `listutils:out` storage.

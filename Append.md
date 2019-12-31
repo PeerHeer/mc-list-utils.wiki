@@ -1,5 +1,5 @@
 # Usage
-Appending to a list can be done using the `data modify` command, which is built-in and **not** used by Dynamic Lists. For dynamic uses, you can use `data modify storage|block|entity <identifier> <path> append from storage|block|entity <identifier> <path>`.
+Appending to a list can be done using the `data modify` command, which is built-in. For dynamic uses, you can use `data modify storage|block|entity <identifier> <path> append from storage|block|entity <identifier> <path>`.
 
 # Errors
 Errors that display when executing the command from chat.
@@ -10,18 +10,13 @@ Errors that display when executing the command from chat.
 | Not a list | `Expected list, got: <value>` |
 
 # Return values
-Values that are returned using `execute store result|success`.
-
-| Value | Meaning |
-| ----- | ----- |
-| `0` | Failure |
-| `>=1` | Amount of lists modified |
+`execute store result` returns the amount of lists that were modified using this operation.
 
 # Example
-Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `dynalist:examples` storage. We want to append the string "baz" to it:
+Take the example list `ExampleList: ["foo", "Hello World!", "foo", "bar"]` in the `listutils:examples` storage. We want to append the string `"baz"` to it:
 
 ```mcfunction
-data modify storage dynalist:examples ExampleList append value "baz"
+data modify storage listutils:examples ExampleList append value "baz"
 ```
 This will result in the list `ExampleList: ["foo", "Hello World!", "foo", "bar", "baz"]`.
 
